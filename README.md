@@ -32,6 +32,29 @@ An **AI-powered chatbot** that analyzes Excel/CSV files, answers natural languag
 - **Version Control:** Git + GitHub
 
 
+  ### 🧮 Data Engineering Libraries
+- **Data Handling:** Pandas, PyArrow, SQLite (in-memory query engine)  
+- **Validation:** Pydantic / Great Expectations (optional for schema and data checks)  
+- **ETL Automation:** Custom Python modules for ingestion and transformation  
+- **Optimization:** Dynamic context selection, SQL optimization, and caching mechanisms  
+- **Scalable Design:** Easily extendable to connect with data warehouses (Snowflake, BigQuery, DuckDB, etc.)
+
+
+## 🧱 Data Engineering Pipeline
+
+The backend is designed as a modular pipeline that automates the complete **data engineering lifecycle**, from ingestion to visualization.
+
+1. **Data Ingestion** → Reads CSV/Excel files using Pandas, automatically infers schema and validates data types.  
+2. **Preprocessing** → Detects numeric, categorical, and datetime columns, and normalizes types for consistency.  
+3. **Query Translation Layer** → Converts user’s natural language questions into optimized SQL queries.  
+4. **Execution Layer** → Executes queries efficiently on in-memory datasets via SQLite or Pandas backend.  
+5. **Aggregation & Caching** → Reuses previous computation results to reduce latency and improve performance.  
+6. **Visualization Layer** → Transforms query results into interactive charts and plots (via Plotly/Matplotlib).  
+
+This architecture ensures **data consistency**, **query optimization**, and **scalable performance**, combining AI capabilities with solid data engineering principles.
+
+
+
 ## 🏗️ Agentic Flow
 
 This diagram shows the multi-agent workflow of the chatbot, illustrating how the user query moves through different agents:
