@@ -31,8 +31,7 @@ An **AI-powered chatbot** that analyzes Excel/CSV files, answers natural languag
 - **Visualization:** Plotly / Matplotlib  
 - **Version Control:** Git + GitHub
 
-
-  ### 🧮 Data Engineering Libraries
+### 🧮 Data Engineering Libraries
 - **Data Handling:** Pandas, PyArrow, SQLite (in-memory query engine)  
 - **Validation:** Pydantic / Great Expectations (optional for schema and data checks)  
 - **ETL Automation:** Custom Python modules for ingestion and transformation  
